@@ -1,0 +1,35 @@
+# Dependencies & build output
+node_modules/
+dist/
+.wrangler/
+.vercel/
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+*.local
+
+# Exclude personal photo & legacy unused screenshots from public repo
+public/assets/irfan.jpg
+public/assets/projects/dennburger-home.webp
+public/assets/projects/dennburger-menu.webp
+public/assets/projects/flutter-directory-desktop.png
+public/assets/projects/flutter-directory-mobile.png
+public/assets/projects/money-tracker-zap.png
+public/assets/projects/pestify-bottle.webp
+public/assets/projects/pestify-guide.webp
+public/assets/projects/pestify-logo.png
+public/assets/projects/sprout-land-game.png
+public/assets/projects/sprout-land-shop.png
+public/assets/projects/taskcaptain-dashboard.png
+public/assets/projects/taskcaptain-game.png
+public/assets/projects/taskcaptain-login.png
+public/assets/projects/taskcaptain-tasks.png
+public/assets/projects/timetable-management.png
+public/assets/projects/zakat-example.png
+public/assets/projects/zakat-home.png
+public/assets/projects/zakat-result.png
