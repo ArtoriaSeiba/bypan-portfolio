@@ -24,7 +24,8 @@
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: only light;
+  forced-color-adjust: none;
   --bg: #faf7ec;
   --surface: #ffffff;
   --recessed: #efead8;
@@ -49,6 +50,7 @@
 }
 
 html {
+  color-scheme: only light;
   background-color: var(--bg);
   color: var(--ink);
   font-family: var(--font-sans);
@@ -61,6 +63,7 @@ html {
 }
 
 body {
+  color-scheme: only light;
   margin: 0;
   background-color: var(--bg);
   color: var(--ink);
